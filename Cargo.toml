@@ -1,0 +1,16 @@
+[workspace]
+
+[package]
+name = "omniforge-verifier"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Standalone zero-dependency open-source verifier for OmniForge counting and compliance certificates (omniforge_ddnnf_v1, omniforge_sumcheck_fs_v1, omniforge_mhs_cert_v1)"
+
+[[bin]]
+name = "omniforge-verifier"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
